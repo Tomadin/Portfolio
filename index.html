@@ -1133,7 +1133,7 @@
             </div>
           </div>
 
-          <div class="viewer panel">
+          <div class="viewer panel" data-viewer="custodial">
             <div
               class="viewer-tabs"
               role="tablist"
@@ -1198,14 +1198,67 @@
             </div>
             <figure class="viewer-stage">
               <img
-                id="stage-img"
                 src="img/custodial-web-accesos.png"
                 alt="Captura de Custodial"
               />
-              <figcaption id="stage-cap">
+              <figcaption data-i18n-cap>
                 Accesos de prestadores — cada ingreso y egreso queda registrado
                 y es auditable
               </figcaption>
+            </figure>
+          </div>
+          <p class="gallery-note" data-i18n="g_note">
+            // capturas en entorno local con datos de demostración
+          </p>
+        </div>
+      </section>
+
+      <!-- ================= PETSHOP MANAGER ================= -->
+      <section id="petshop">
+        <div class="wrap">
+          <span class="sec-label" data-i18n="lbl_pet">★ proyecto en equipo · en desarrollo</span>
+          <h2>PetShop Manager</h2>
+          <div class="case-narrative">
+            <p data-i18n="pet_p1">
+              Sistema multicomercio para petshops: inventario, clientes y
+              <strong>suscripciones con entregas recurrentes</strong>, con
+              seguimiento de cobros. Lo desarrollamos en un equipo de cuatro
+              personas.
+            </p>
+            <p data-i18n="pet_p2">
+              <strong>Mi aporte:</strong> login con JWT, roles y alta de
+              comercios; la pantalla de gestión de comercios; la edición y
+              eliminación de suscripciones en el backend y la sincronización de
+              precios y envío en las suscripciones vigentes.
+            </p>
+            <div class="chips">
+              <span class="chip">Java 21</span><span class="chip">Spring Boot</span>
+              <span class="chip">Spring Security</span><span class="chip">JWT + RBAC</span>
+              <span class="chip">MySQL</span><span class="chip">React 19</span>
+              <span class="chip">Vite</span><span class="chip">Tailwind CSS</span>
+            </div>
+          </div>
+
+          <div class="viewer panel" data-viewer="petshop">
+            <div
+              class="viewer-tabs"
+              role="tablist"
+              aria-label="Pantallas de PetShop Manager"
+            >
+              <span class="tab-group" data-i18n="tg_web">panel web</span>
+              <button class="vtab" role="tab" aria-selected="true" data-shot="0" data-i18n="ptab1">inicio</button>
+              <button class="vtab" role="tab" aria-selected="false" data-shot="1" data-i18n="ptab2">suscripciones</button>
+              <button class="vtab" role="tab" aria-selected="false" data-shot="2" data-i18n="ptab3">cobros</button>
+              <button class="vtab" role="tab" aria-selected="false" data-shot="3" data-i18n="ptab4">inventario</button>
+              <span class="tab-group" data-i18n="tg_mobile">web en celular</span>
+              <button class="vtab" role="tab" aria-selected="false" data-shot="4" data-i18n="ptab2">suscripciones</button>
+            </div>
+            <figure class="viewer-stage">
+              <img
+                src="img/petshop-web-inicio.png"
+                alt="Captura de PetShop Manager"
+              />
+              <figcaption data-i18n-cap></figcaption>
             </figure>
           </div>
           <p class="gallery-note" data-i18n="g_note">
@@ -1564,6 +1617,21 @@
             "I'm Brian Tomadin, a backend developer specializing in Java and Spring Boot. I designed, built, and now operate a management system used under contract by a private security company in Mendoza. I don't showcase tutorials; I showcase software running in production.",
           st_env: "environment: production",
           st_since: "running 24/7",
+          lbl_pet: "★ team project · in development",
+          pet_p1:
+            "A multi-business system for pet shops: inventory, customers, and <strong>subscriptions with recurring deliveries</strong>, with payment tracking. We're building it as a team of four.",
+          pet_p2:
+            "<strong>My contribution:</strong> JWT login, roles, and business onboarding; the business management screen; subscription editing and deletion in the backend, and price and shipping sync for current subscriptions.",
+          tg_mobile: "web on mobile",
+          ptab1: "home",
+          ptab2: "subscriptions",
+          ptab3: "payments",
+          ptab4: "inventory",
+          pcap1: "Dashboard — upcoming deliveries and low-stock products",
+          pcap2: "Base plans and subscriptions by status",
+          pcap3: "Pending payments and customer reminders (simulated sending)",
+          pcap4: "Inventory with minimum stock alerts",
+          pcapm1: "Subscriptions on a phone screen",
           lbl_case: "★ real-world case",
           case_p1:
             "The company managed its entire operation through WhatsApp: orders, updates, and reports were scattered across chats, with no reliable way to verify staff reports. Custodial replaces that workflow with <strong>verifiable records</strong>: a Spring Boot backend, an Android app for field staff, and a management dashboard, currently operating in <strong>Mendoza</strong>.",
@@ -1662,6 +1730,21 @@
             "Soy Brian Tomadin, desarrollador backend especializado en Java y Spring Boot. Diseñé, construí y opero un sistema de gestión que una empresa de seguridad privada usa todos los días en Mendoza, bajo contrato. No muestro tutoriales: muestro software funcionando con un cliente.",
           st_env: "entorno: producción",
           st_since: "operación 24/7",
+          lbl_pet: "★ proyecto en equipo · en desarrollo",
+          pet_p1:
+            "Sistema multicomercio para petshops: inventario, clientes y <strong>suscripciones con entregas recurrentes</strong>, con seguimiento de cobros. Lo desarrollamos en un equipo de cuatro personas.",
+          pet_p2:
+            "<strong>Mi aporte:</strong> login con JWT, roles y alta de comercios; la pantalla de gestión de comercios; la edición y eliminación de suscripciones en el backend y la sincronización de precios y envío en las suscripciones vigentes.",
+          tg_mobile: "web en celular",
+          ptab1: "inicio",
+          ptab2: "suscripciones",
+          ptab3: "cobros",
+          ptab4: "inventario",
+          pcap1: "Inicio — próximas entregas y productos con stock crítico",
+          pcap2: "Planes base y suscripciones filtradas por estado",
+          pcap3: "Cobros pendientes y avisos a clientes (envío simulado)",
+          pcap4: "Inventario con alertas de stock mínimo",
+          pcapm1: "Suscripciones en pantalla de celular",
           lbl_case: "★ caso real",
           case_p1:
             "La operación de la empresa se manejaba enteramente por WhatsApp: órdenes, novedades y reportes en chats sueltos, sin forma de comprobar si lo que informaba cada operario era cierto. Custodial reemplaza eso con <strong>registros verificables</strong>: backend en Spring Boot, app Android para el personal en campo y panel de gestión, hoy funcionando en <strong>Mendoza</strong>.",
@@ -1745,34 +1828,36 @@
       };
 
       let currentLang = DEFAULT_LANG;
-      let currentShot = 0;
 
-      const SHOTS = [
-        { src: "img/custodial-web-accesos.png", cap: "cap1", portrait: false },
-        {
-          src: "img/custodial-web-incidente.png",
-          cap: "cap2",
-          portrait: false,
-        },
-        {
-          src: "img/custodial-web-productividad.png",
-          cap: "cap3",
-          portrait: false,
-        },
-        { src: "img/custodial-app-tareas.png", cap: "capm1", portrait: true },
-        { src: "img/custodial-app-pases.png", cap: "capm2", portrait: true },
-        {
-          src: "img/custodial-app-emergencias.png",
-          cap: "capm3",
-          portrait: true,
-        },
-      ];
+      const VIEWERS = {
+        custodial: [
+          { src: "img/custodial-web-accesos.png", cap: "cap1", portrait: false },
+          { src: "img/custodial-web-incidente.png", cap: "cap2", portrait: false },
+          { src: "img/custodial-web-productividad.png", cap: "cap3", portrait: false },
+          { src: "img/custodial-app-tareas.png", cap: "capm1", portrait: true },
+          { src: "img/custodial-app-pases.png", cap: "capm2", portrait: true },
+          { src: "img/custodial-app-emergencias.png", cap: "capm3", portrait: true },
+        ],
+        petshop: [
+          { src: "img/petshop-web-inicio.png", cap: "pcap1", portrait: false },
+          { src: "img/petshop-web-suscripciones.png", cap: "pcap2", portrait: false },
+          { src: "img/petshop-web-cobros.png", cap: "pcap3", portrait: false },
+          { src: "img/petshop-web-inventario.png", cap: "pcap4", portrait: false },
+          { src: "img/petshop-movil-suscripciones.png", cap: "pcapm1", portrait: true },
+        ],
+      };
 
-      function showShot(i) {
-        currentShot = i;
-        const img = document.getElementById("stage-img");
-        const cap = document.getElementById("stage-cap");
-        const shot = SHOTS[i];
+      function setCaption(viewer) {
+        const shot = VIEWERS[viewer.dataset.viewer][Number(viewer.dataset.current || 0)];
+        viewer.querySelector("[data-i18n-cap]").innerHTML = I18N[currentLang][shot.cap];
+        viewer.querySelector(".viewer-stage img").alt =
+          I18N[currentLang][shot.cap].replace(/<[^>]*>/g, "");
+      }
+
+      function showShot(viewer, i) {
+        viewer.dataset.current = i;
+        const img = viewer.querySelector(".viewer-stage img");
+        const shot = VIEWERS[viewer.dataset.viewer][i];
         img.classList.add("fading");
         img.onload = () => {
           img.classList.remove("fading");
@@ -1786,31 +1871,36 @@
           console.error("Could not load screenshot:", shot.src);
         };
         setTimeout(() => {
-          img.alt = I18N[currentLang][shot.cap].replace(/<[^>]*>/g, "");
           img.classList.toggle("portrait", shot.portrait);
-          cap.innerHTML = I18N[currentLang][shot.cap];
+          setCaption(viewer);
           img.src = shot.src;
           if (img.complete) img.classList.remove("fading");
         }, 120);
-        document
+        viewer
           .querySelectorAll(".vtab")
           .forEach((b) =>
             b.setAttribute("aria-selected", Number(b.dataset.shot) === i),
           );
       }
 
-      document
-        .querySelectorAll(".vtab")
-        .forEach((b) =>
-          b.addEventListener("click", () => showShot(Number(b.dataset.shot))),
-        );
+      document.querySelectorAll("[data-viewer]").forEach((viewer) =>
+        viewer
+          .querySelectorAll(".vtab")
+          .forEach((b) =>
+            b.addEventListener("click", () =>
+              showShot(viewer, Number(b.dataset.shot)),
+            ),
+          ),
+      );
 
       // precarga para que el cambio de pestaña sea instantáneo
       window.addEventListener("load", () =>
-        SHOTS.forEach((s) => {
-          const im = new Image();
-          im.src = s.src;
-        }),
+        Object.values(VIEWERS)
+          .flat()
+          .forEach((s) => {
+            const im = new Image();
+            im.src = s.src;
+          }),
       );
 
       function setLang(lang) {
@@ -1831,8 +1921,7 @@
         document
           .getElementById("btn-en")
           .setAttribute("aria-pressed", lang === "en");
-        document.getElementById("stage-cap").innerHTML =
-          I18N[lang][SHOTS[currentShot].cap];
+        document.querySelectorAll("[data-viewer]").forEach(setCaption);
       }
 
       // estrellas pixel generadas una sola vez (posiciones deterministas)
